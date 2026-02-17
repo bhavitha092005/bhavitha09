@@ -57,7 +57,33 @@ I enjoy designing REST APIs, implementing secure authentication systems, and bui
 
 ---
 
-## 🔥 Featured Project
+## 🔥 Featured Projects
+
+📌 Internship Application Tracker
+
+A secure full-stack web application designed to help users efficiently manage and monitor internship applications through structured workflows and status-based tracking.
+
+✔ Key Highlights
+
+Secure Authentication with Spring Security
+
+BCrypt Password Encryption
+
+Status-Driven Application Workflow
+
+Dynamic Dashboard with Real-Time Insights
+
+User-Specific Data Isolation
+
+RESTful API Design
+
+Clean Layered Architecture
+
+Tech Used
+
+Backend: Java, Spring Boot, Spring Security, REST APIs, MySQL
+Frontend: HTML, CSS, JavaScript
+__________________________________________________________________________________________________________________________________________________________________
 
 # 🧾 Smart Expense & Budget Manager
 
