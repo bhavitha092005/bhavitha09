@@ -1,1 +1,111 @@
-# bhavitha09
+# 👋 Hi, I'm Pala Bhavitha
+
+🚀 Full Stack Developer | Backend-Focused Engineer  
+
+---
+
+## 👩‍💻 About Me
+
+I am a Full Stack Developer with strong backend expertise in Java and Spring Boot.  
+I focus on building secure, scalable, and production-ready web applications using clean architecture and industry best practices.
+
+I enjoy designing REST APIs, implementing secure authentication systems, and building real-world applications.
+
+---
+
+## 🛠 Tech Stack
+
+### 🔹 Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql" />
+</p>
+
+- Java  
+- Spring Boot  
+- Spring Security  
+- REST APIs  
+- MySQL  
+
+---
+
+### 🔹 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+- HTML5  
+- CSS3  
+- JavaScript  
+
+---
+
+### 🔹 Tools & IDEs
+<p>
+  <img src="https://skillicons.dev/icons?i=idea,eclipse,vscode" />
+  <img src="https://skillicons.dev/icons?i=git" />
+</p>
+
+- Spring Tool Suite (STS)  
+- IntelliJ IDEA  
+- Eclipse  
+- VS Code  
+- Postman  
+
+<p>
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="50" height="50"/>
+</p>
+
+---
+
+## 🔥 Featured Project
+
+# 🧾 Smart Expense & Budget Manager
+
+A secure full-stack web application that allows users to manage expenses and monthly budgets with real-time dashboard insights.
+
+### ✔ Key Highlights
+
+- JWT-based Stateless Authentication  
+- BCrypt Password Encryption  
+- Role-Based Access Control (USER / ADMIN)  
+- Expense & Budget Management  
+- Monthly Financial Dashboard  
+- Clean Layered Architecture  
+- RESTful API Design  
+
+### Tech Used
+
+Backend: Java, Spring Boot, Spring Security, REST APIs, MySQL  
+Frontend: HTML, CSS, JavaScript  
+
+---
+
+## 📈 What I Focus On
+
+- Secure Backend Development  
+- Clean Architecture & Code Practices  
+- API Design & Integration  
+- Database Design & Optimization  
+- Authentication & Authorization Systems  
+
+---
+
+## 🎯 Currently Learning
+
+- Advanced Spring Security  
+- Microservices Architecture  
+- Cloud Deployment  
+- System Design Fundamentals  
+
+---
+
+## 📫 Connect With Me
+
+LinkedIn: www.linkedin.com/in/bhavitha-pala
+
+
+Email:   bhavithapala09@gmail.com
+
+---
+
+⭐ Always learning. Always building.
