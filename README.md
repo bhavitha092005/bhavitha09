@@ -59,7 +59,7 @@ I enjoy designing REST APIs, implementing secure authentication systems, and bui
 
 ## 🔥 Featured Projects
 
-Job Tracker System
+ 🔥 Job Tracker System
 
 Full-stack web application designed to manage recruitment workflows with secure role-based interactions.
 
@@ -89,8 +89,8 @@ Automated email notifications
 Core Concepts
 
 Spring Security • REST APIs • JPA • Workflow Logic • System Design
-
-
+___________________________________________________________________________________________________________________________________________________________________________________________________________________
+ 
 📌 Internship Application Tracker
 
 A secure full-stack web application designed to help users efficiently manage and monitor internship applications through structured workflows and status-based tracking.
